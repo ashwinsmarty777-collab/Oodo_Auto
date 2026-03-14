@@ -11,22 +11,57 @@
 //
 //	WebDriverManager.chromedriver().setup();
 //	WebDriver driver = new ChromeDriver();
-//	driver.get("https://practicetestautomation.com/practice-test-login/");
+//	driver.get("https://letcode.in/test");
 //	driver.manage().window().maximize();
 //	Thread.sleep(2000);
-//	WebElement user=driver.findElement(By.id("username"));
-//	user.sendKeys("students");
+//	driver.findElement(By.xpath("//a[@href='/edit']")).click();
+//	Thread.sleep(5000);
+//	driver.findElement(By.id("fullName")).sendKeys("Ashwin");
+//	Thread.sleep(2000);
+//	WebElement user=driver.findElement(By.id("join"));
 //	user.clear();
 //	Thread.sleep(2000);
-//	user.sendKeys("student");
-//	//driver.findElement(By.id("username")).sendKeys("student");
-//	//Thread.sleep(2000);
-//	driver.findElement(By.id("password")).sendKeys("Password123");
+//	
+//	user.sendKeys("I Am Always Bad");
+//	WebElement user1=driver.findElement(By.id("getMe"));
+//	user1.clear();
 //	Thread.sleep(2000);
-//	driver.findElement(By.id("submit")).click();
-//	Thread.sleep(5000);
-//	driver.findElement(By.xpath("//a[text()='Log out']")).click();
+//	user1.sendKeys("Lion");
+//	
+//	WebElement user2=driver.findElement(By.id("clearMe"));
+//	user2.clear();
+//	Thread.sleep(2000);
+//	user2.sendKeys("JD");
+//	
+//	//WebElement user3=driver.findElement(By.id("clearMe"));
+//	
+//	
+//	
+////	driver.findElement(By.cssSelector("#username")).sendKeys("student");
+////	Thread.sleep(2000);
+////	driver.findElement(By.cssSelector("input[name='password'][type='password']")).sendKeys("Password123");
+////	Thread.sleep(2000);
+////	driver.findElement(By.cssSelector("button.btn")).click();
+////	Thread.sleep(5000);
+////    driver.findElement(By.xpath("//a[text()='Log out']")).click();
+//
 //    
+//    
+//    
+//    
+//    //	WebElement user=driver.findElement(By.id("username"));
+////	user.sendKeys("students");
+////	user.clear();
+////	Thread.sleep(2000);
+////	user.sendKeys("student");
+////	//driver.findElement(By.id("username")).sendKeys("student");
+////	//Thread.sleep(2000);
+////	driver.findElement(By.id("password")).sendKeys("Password123");
+////	Thread.sleep(2000);
+////	driver.findElement(By.id("submit")).click();
+////	Thread.sleep(5000);
+////	driver.findElement(By.xpath("//a[text()='Log out']")).click();
+////    
 //    
 //	
 //} 
